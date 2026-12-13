@@ -130,32 +130,32 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   '3':
+  - HOME
   - PAGE UP
-  - {t: ▽, type: trans}
   - UP ARROW
-  - {t: ▽, type: trans}
   - PAGE DOWN
+  - END
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Gui+UP ARROW
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - HOME
+  - Ctl+A
   - LEFT
   - DOWN
   - RIGHT ARROW
-  - END
+  - Sft+ENTER
   - Gui+Sft+S
   - {t: ▽, type: trans}
   - Gui+LEFT ARROW
   - Gui+DOWN ARROW
   - Gui+RIGHT ARROW
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Ctl+Z
+  - Ctl+X
+  - Ctl+C
+  - Ctl+V
+  - Ctl+Y
   - PLAY PAUSE
   - PRINTSCREEN
   - {t: ▽, type: trans}
